@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Noto Sans SC", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #353849 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #353849;
+  border-radius: 3px;
+}
+
+.highlight-pulse {
+  animation: pulse-highlight 0.8s ease-in-out 3;
+  outline: 2px solid #F59E0B;
+  outline-offset: 2px;
+  z-index: 9999;
+  position: relative;
+}
+
+.highlight-label {
+  position: absolute;
+  top: -28px;
+  left: 0;
+  background: #F59E0B;
+  color: #0F1117;
+  font-family: "Fira Code", monospace;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px 4px 0 0;
+  white-space: nowrap;
+  z-index: 10000;
+}
+
+@layer utilities {
+  .glow-border {
+    box-shadow: 0 0 0 1px rgba(0, 229, 160, 0.15), 0 0 20px rgba(0, 229, 160, 0.05);
+  }
+}
